@@ -1,34 +1,32 @@
 {
-  "run_time": "2026-12-01T12:30:45.547280+00:00",
-  "run_time_sh": "2026-12-01 20:30",
+  "run_time": "2026-12-02T16:55:33.441155+00:00",
+  "run_time_sh": "2026-12-03 00:55",
   "videos": [
     {
-      "video_id": "oRrw7dPQd30",
+      "video_id": "VKKIlHl7GLU",
       "brand": "Fluke 福禄克",
       "channel": "Fluke Corporation",
       "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
-      "title": "Fluke ii1050 Acoustic Imager Unboxing | Thermal Accessory Kit with iSee TC03A",
-      "url": "https://www.youtube.com/watch?v=oRrw7dPQd30",
-      "views": "263",
+      "title": "Fluke ii1050 Acoustic Imager Unboxing | SB140 SoundBeacon™ & Thermal Camera Kit",
+      "url": "https://www.youtube.com/watch?v=VKKIlHl7GLU",
+      "views": "8",
       "source": "rss",
-      "published_sh": "2026-11-30 23:30",
+      "published_sh": "2026-12-02 23:30",
       "published_approx": false,
-      "carry": true,
-      "first_seen_run": "2026-12-01T10:02:48.911299+00:00"
+      "carry": false
     },
     {
-      "video_id": "Gdvy-hIRNh4",
-      "brand": "WIKA 威卡",
-      "channel": "WIKA Group",
-      "channel_id": "UCzm89EssQbaLCtxS1oXNwpA",
-      "title": "Gravimetrische Füllstandsmessung für Tanks und Silos | WIKA",
-      "url": "https://www.youtube.com/watch?v=Gdvy-hIRNh4",
-      "views": "62",
+      "video_id": "ZIET4XGlmqo",
+      "brand": "Fluke 福禄克",
+      "channel": "Fluke Corporation",
+      "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
+      "title": "Fluke DMM",
+      "url": "https://www.youtube.com/shorts/ZIET4XGlmqo",
+      "views": "436",
       "source": "rss",
-      "published_sh": "2026-11-30 19:55",
+      "published_sh": "2026-12-01 23:54",
       "published_approx": false,
-      "carry": true,
-      "first_seen_run": "2026-12-01T10:02:48.911299+00:00"
+      "carry": false
     }
   ],
   "channels_ok": 15
