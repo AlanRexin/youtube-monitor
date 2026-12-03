@@ -1,6 +1,6 @@
 {
-  "run_time": "2026-12-03T21:03:32.910621+00:00",
-  "run_time_sh": "2026-12-04 05:03",
+  "run_time": "2026-12-03T22:27:57.025544+00:00",
+  "run_time_sh": "2026-12-04 06:27",
   "videos": [
     {
       "video_id": "Q5OGgnn9lGI",
@@ -13,7 +13,8 @@
       "source": "rss",
       "published_sh": "2026-12-04 01:53",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-03T21:03:32.910621+00:00"
     },
     {
       "video_id": "hE_vBmtH_58",
@@ -26,7 +27,8 @@
       "source": "rss",
       "published_sh": "2026-12-04 00:38",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-03T21:03:32.910621+00:00"
     },
     {
       "video_id": "hds8HX62wVE",
@@ -39,7 +41,8 @@
       "source": "rss",
       "published_sh": "2026-12-03 19:00",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-03T21:03:32.910621+00:00"
     },
     {
       "video_id": "Tz1sDWGzadU",
@@ -52,7 +55,8 @@
       "source": "rss",
       "published_sh": "2026-12-03 18:32",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-03T21:03:32.910621+00:00"
     }
   ],
   "channels_ok": 15
