@@ -1,34 +1,58 @@
 {
-  "run_time": "2026-12-02T18:44:28.691881+00:00",
-  "run_time_sh": "2026-12-03 02:44",
+  "run_time": "2026-12-03T21:03:32.910621+00:00",
+  "run_time_sh": "2026-12-04 05:03",
   "videos": [
     {
-      "video_id": "VKKIlHl7GLU",
+      "video_id": "Q5OGgnn9lGI",
       "brand": "Fluke 福禄克",
       "channel": "Fluke Corporation",
       "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
-      "title": "Fluke ii1050 Acoustic Imager Unboxing | SB140 SoundBeacon™ & Thermal Camera Kit",
-      "url": "https://www.youtube.com/watch?v=VKKIlHl7GLU",
-      "views": "8",
+      "title": "Fluke ii1050 & ii1030 with iSee™ TC03A  | Acoustic and Thermal Inspection in One Workflow",
+      "url": "https://www.youtube.com/watch?v=Q5OGgnn9lGI",
+      "views": "19",
       "source": "rss",
-      "published_sh": "2026-12-02 23:30",
+      "published_sh": "2026-12-04 01:53",
       "published_approx": false,
-      "carry": true,
-      "first_seen_run": "2026-12-02T16:55:33.441155+00:00"
+      "carry": false
     },
     {
-      "video_id": "ZIET4XGlmqo",
+      "video_id": "hE_vBmtH_58",
       "brand": "Fluke 福禄克",
       "channel": "Fluke Corporation",
       "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
-      "title": "Fluke DMM",
-      "url": "https://www.youtube.com/shorts/ZIET4XGlmqo",
-      "views": "436",
+      "title": "Fluke 381 Remote Display Clamp Meter",
+      "url": "https://www.youtube.com/shorts/hE_vBmtH_58",
+      "views": "287",
       "source": "rss",
-      "published_sh": "2026-12-01 23:54",
+      "published_sh": "2026-12-04 00:38",
       "published_approx": false,
-      "carry": true,
-      "first_seen_run": "2026-12-02T16:55:33.441155+00:00"
+      "carry": false
+    },
+    {
+      "video_id": "hds8HX62wVE",
+      "brand": "WIKA 威卡",
+      "channel": "WIKA Group",
+      "channel_id": "UCzm89EssQbaLCtxS1oXNwpA",
+      "title": "Industrielle Messtechnik: WIKA-Highlights auf der SPS",
+      "url": "https://www.youtube.com/watch?v=hds8HX62wVE",
+      "views": "40",
+      "source": "rss",
+      "published_sh": "2026-12-03 19:00",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "Tz1sDWGzadU",
+      "brand": "WIKA 威卡",
+      "channel": "WIKA Group",
+      "channel_id": "UCzm89EssQbaLCtxS1oXNwpA",
+      "title": "Capteur de densité et de température DTG-30 | Mélange d’hydrogène dans le gaz naturel",
+      "url": "https://www.youtube.com/watch?v=Tz1sDWGzadU",
+      "views": "11",
+      "source": "rss",
+      "published_sh": "2026-12-03 18:32",
+      "published_approx": false,
+      "carry": false
     }
   ],
   "channels_ok": 15
