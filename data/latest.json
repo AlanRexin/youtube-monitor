@@ -1,13 +1,13 @@
 {
-  "run_time": "2026-12-08T07:11:31.628528+00:00",
-  "run_time_sh": "2026-12-08 15:11",
-  "window_start_sh": "2026-12-07 11:48",
+  "run_time": "2026-12-08T08:46:36.428630+00:00",
+  "run_time_sh": "2026-12-08 16:46",
+  "window_start_sh": "2026-12-07 15:46",
   "channels_enabled": 15,
   "channels_ok": 15,
   "runner_count": 2,
   "new_count": 7,
-  "fresh_count": 7,
-  "carry_count": 0,
+  "fresh_count": 0,
+  "carry_count": 7,
   "report_at_sh": "2026-12-08 09:00",
   "videos": [
     {
@@ -21,7 +21,8 @@
       "source": "rss",
       "published_sh": "2026-12-08 07:34",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "rO0ebMjhfGg",
@@ -34,7 +35,8 @@
       "source": "rss",
       "published_sh": "2026-12-08 07:30",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "beLtmFxu5gU",
@@ -47,7 +49,8 @@
       "source": "rss",
       "published_sh": "2026-12-08 06:27",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "ZLngmeVBAyU",
@@ -60,7 +63,8 @@
       "source": "rss",
       "published_sh": "2026-12-08 06:23",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "cxQy9ZGNFuQ",
@@ -73,7 +77,8 @@
       "source": "rss",
       "published_sh": "2026-12-08 06:18",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "8JCfw3xrIYA",
@@ -86,7 +91,8 @@
       "source": "rss",
       "published_sh": "2026-12-07 22:55",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "Fu-xCSYdVFk",
@@ -99,12 +105,13 @@
       "source": "rss",
       "published_sh": "2026-12-07 17:48",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     }
   ],
   "failures": [],
   "status": "ok",
-  "catchup": true,
+  "catchup": false,
   "sources": {
     "rss": 15
   },

@@ -1,6 +1,6 @@
 {
-  "run_time": "2026-12-08T07:11:31.628528+00:00",
-  "run_time_sh": "2026-12-08 15:11",
+  "run_time": "2026-12-08T08:46:36.428630+00:00",
+  "run_time_sh": "2026-12-08 16:46",
   "videos": [
     {
       "video_id": "rELwiYKUxlg",
@@ -13,7 +13,8 @@
       "source": "rss",
       "published_sh": "2026-12-08 07:34",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "rO0ebMjhfGg",
@@ -26,7 +27,8 @@
       "source": "rss",
       "published_sh": "2026-12-08 07:30",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "beLtmFxu5gU",
@@ -39,7 +41,8 @@
       "source": "rss",
       "published_sh": "2026-12-08 06:27",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "ZLngmeVBAyU",
@@ -52,7 +55,8 @@
       "source": "rss",
       "published_sh": "2026-12-08 06:23",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "cxQy9ZGNFuQ",
@@ -65,7 +69,8 @@
       "source": "rss",
       "published_sh": "2026-12-08 06:18",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "8JCfw3xrIYA",
@@ -78,7 +83,8 @@
       "source": "rss",
       "published_sh": "2026-12-07 22:55",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     },
     {
       "video_id": "Fu-xCSYdVFk",
@@ -91,7 +97,8 @@
       "source": "rss",
       "published_sh": "2026-12-07 17:48",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-08T07:11:31.628528+00:00"
     }
   ],
   "channels_ok": 15
