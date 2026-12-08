@@ -1,6 +1,98 @@
 {
-  "run_time": "2026-12-07T04:48:42.416665+00:00",
-  "run_time_sh": "2026-12-07 12:48",
-  "videos": [],
+  "run_time": "2026-12-08T07:11:31.628528+00:00",
+  "run_time_sh": "2026-12-08 15:11",
+  "videos": [
+    {
+      "video_id": "rELwiYKUxlg",
+      "brand": "AMETEK 阿美特克",
+      "channel": "AMETEK STC",
+      "channel_id": "UCtSsF3FPbpTLyp_8OSPYaRA",
+      "title": "PTCt overview",
+      "url": "https://www.youtube.com/watch?v=rELwiYKUxlg",
+      "views": "1",
+      "source": "rss",
+      "published_sh": "2026-12-08 07:34",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "rO0ebMjhfGg",
+      "brand": "AMETEK 阿美特克",
+      "channel": "AMETEK STC",
+      "channel_id": "UCtSsF3FPbpTLyp_8OSPYaRA",
+      "title": "Introduction to PTCt-660",
+      "url": "https://www.youtube.com/watch?v=rO0ebMjhfGg",
+      "views": "0",
+      "source": "rss",
+      "published_sh": "2026-12-08 07:30",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "beLtmFxu5gU",
+      "brand": "AMETEK 阿美特克",
+      "channel": "AMETEK STC",
+      "channel_id": "UCtSsF3FPbpTLyp_8OSPYaRA",
+      "title": "Introduction to the PTCt-425",
+      "url": "https://www.youtube.com/watch?v=beLtmFxu5gU",
+      "views": "1",
+      "source": "rss",
+      "published_sh": "2026-12-08 06:27",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "ZLngmeVBAyU",
+      "brand": "AMETEK 阿美特克",
+      "channel": "AMETEK STC",
+      "channel_id": "UCtSsF3FPbpTLyp_8OSPYaRA",
+      "title": "Introduction to PTCt-155",
+      "url": "https://www.youtube.com/watch?v=ZLngmeVBAyU",
+      "views": "3",
+      "source": "rss",
+      "published_sh": "2026-12-08 06:23",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "cxQy9ZGNFuQ",
+      "brand": "AMETEK 阿美特克",
+      "channel": "AMETEK STC",
+      "channel_id": "UCtSsF3FPbpTLyp_8OSPYaRA",
+      "title": "Introduction to PTCt-125",
+      "url": "https://www.youtube.com/watch?v=cxQy9ZGNFuQ",
+      "views": "2",
+      "source": "rss",
+      "published_sh": "2026-12-08 06:18",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "8JCfw3xrIYA",
+      "brand": "Fluke 福禄克",
+      "channel": "Fluke Corporation",
+      "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
+      "title": "Fluke Tools",
+      "url": "https://www.youtube.com/shorts/8JCfw3xrIYA",
+      "views": "373",
+      "source": "rss",
+      "published_sh": "2026-12-07 22:55",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "Fu-xCSYdVFk",
+      "brand": "WIKA 威卡",
+      "channel": "WIKA Group",
+      "channel_id": "UCzm89EssQbaLCtxS1oXNwpA",
+      "title": "Bohrlochüberwachung mit LoRaWAN® | Success Story Neptune Energy & WIKA",
+      "url": "https://www.youtube.com/watch?v=Fu-xCSYdVFk",
+      "views": "44",
+      "source": "rss",
+      "published_sh": "2026-12-07 17:48",
+      "published_approx": false,
+      "carry": false
+    }
+  ],
   "channels_ok": 15
 }
