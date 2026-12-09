@@ -1,13 +1,13 @@
 {
-  "run_time": "2026-12-09T05:59:10.827549+00:00",
-  "run_time_sh": "2026-12-09 13:59",
-  "window_start_sh": "2026-12-08 12:59",
+  "run_time": "2026-12-09T08:08:38.047464+00:00",
+  "run_time_sh": "2026-12-09 16:08",
+  "window_start_sh": "2026-12-08 15:08",
   "channels_enabled": 15,
   "channels_ok": 15,
   "runner_count": 2,
   "new_count": 2,
-  "fresh_count": 2,
-  "carry_count": 0,
+  "fresh_count": 0,
+  "carry_count": 2,
   "report_at_sh": "2026-12-09 09:00",
   "videos": [
     {
@@ -21,7 +21,8 @@
       "source": "rss",
       "published_sh": "2026-12-09 00:38",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-09T05:59:10.827549+00:00"
     },
     {
       "video_id": "-k1P_UF29qg",
@@ -34,16 +35,15 @@
       "source": "rss",
       "published_sh": "2026-12-08 22:54",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-09T05:59:10.827549+00:00"
     }
   ],
   "failures": [],
   "status": "ok",
   "catchup": false,
   "sources": {
-    "rss": 11,
-    "innertube": 3,
-    "rss_proxy": 1
+    "rss": 15
   },
   "note": null,
   "webhook": {
