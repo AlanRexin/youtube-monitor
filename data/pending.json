@@ -1,38 +1,5 @@
 {
-  "updated": "2026-12-09T08:08:38.047464+00:00",
-  "report_at": "2026-12-09T09:00:00+08:00",
-  "items": {
-    "MI9cpNI0mGA": {
-      "first_seen_run": "2026-12-09T05:59:10.827549+00:00",
-      "item": {
-        "video_id": "MI9cpNI0mGA",
-        "brand": "AMETEK 阿美特克",
-        "channel": "AMETEK STC",
-        "channel_id": "UCtSsF3FPbpTLyp_8OSPYaRA",
-        "title": "AMETEK Company Video",
-        "url": "https://www.youtube.com/watch?v=MI9cpNI0mGA",
-        "views": "5",
-        "source": "rss",
-        "published_sh": "2026-12-09 00:38",
-        "published_approx": false,
-        "carry": false
-      }
-    },
-    "-k1P_UF29qg": {
-      "first_seen_run": "2026-12-09T05:59:10.827549+00:00",
-      "item": {
-        "video_id": "-k1P_UF29qg",
-        "brand": "Mensor（WIKA 校准品牌）",
-        "channel": "Mensor LP",
-        "channel_id": "UCQe1k4TudcvW1MVoHDaVaxQ",
-        "title": "CPH6670 Tutorial: Pressurizing and Applying Vacuum to a DUT",
-        "url": "https://www.youtube.com/watch?v=-k1P_UF29qg",
-        "views": "28",
-        "source": "rss",
-        "published_sh": "2026-12-08 22:54",
-        "published_approx": false,
-        "carry": false
-      }
-    }
-  }
+  "updated": "2026-12-10T09:51:17.125889+00:00",
+  "report_at": "2026-12-10T09:00:00+08:00",
+  "items": {}
 }
