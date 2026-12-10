@@ -1,7 +1,7 @@
 {
-  "run_time": "2026-12-10T09:51:17.125889+00:00",
-  "run_time_sh": "2026-12-10 17:51",
-  "window_start_sh": "2026-12-09 15:08",
+  "run_time": "2026-12-10T11:43:17.354947+00:00",
+  "run_time_sh": "2026-12-10 19:43",
+  "window_start_sh": "2026-12-09 18:43",
   "channels_enabled": 15,
   "channels_ok": 15,
   "runner_count": 2,
@@ -12,7 +12,7 @@
   "videos": [],
   "failures": [],
   "status": "ok",
-  "catchup": true,
+  "catchup": false,
   "sources": {
     "rss": 15
   },
