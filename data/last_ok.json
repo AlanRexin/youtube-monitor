@@ -1,6 +1,72 @@
 {
-  "run_time": "2026-12-10T11:43:17.354947+00:00",
-  "run_time_sh": "2026-12-10 19:43",
-  "videos": [],
+  "run_time": "2026-12-11T10:59:06.070622+00:00",
+  "run_time_sh": "2026-12-11 18:59",
+  "videos": [
+    {
+      "video_id": "I0IJupMPxwE",
+      "brand": "WIKA 威卡",
+      "channel": "WIKA Group",
+      "channel_id": "UCzm89EssQbaLCtxS1oXNwpA",
+      "title": "Bohrlochüberwachung mit LoRaWAN® | Success Story Neptune Energy & WIKA",
+      "url": "https://www.youtube.com/watch?v=I0IJupMPxwE",
+      "views": "9",
+      "source": "rss",
+      "published_sh": "2026-12-11 15:35",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "vcCOBVS4e2A",
+      "brand": "Fluke 福禄克",
+      "channel": "Fluke Corporation",
+      "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
+      "title": "Fluke 376 FC Clamp Meter",
+      "url": "https://www.youtube.com/shorts/vcCOBVS4e2A",
+      "views": "1760",
+      "source": "rss",
+      "published_sh": "2026-12-11 00:16",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "wuzpAJATL8o",
+      "brand": "AMETEK 阿美特克",
+      "channel": "AMETEK STC",
+      "channel_id": "UCtSsF3FPbpTLyp_8OSPYaRA",
+      "title": "AMETEK Sensors, Test & Calibration | Company Overview",
+      "url": "https://www.youtube.com/watch?v=wuzpAJATL8o",
+      "views": "18",
+      "source": "rss",
+      "published_sh": "2026-12-10 22:42",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "2j8nSWHx-pk",
+      "brand": "AMETEK 阿美特克",
+      "channel": "AMETEK STC",
+      "channel_id": "UCtSsF3FPbpTLyp_8OSPYaRA",
+      "title": "Chatillon DFE3 Digital Force Gauge | Easy & Accurate Force Measurement",
+      "url": "https://www.youtube.com/watch?v=2j8nSWHx-pk",
+      "views": "4",
+      "source": "rss",
+      "published_sh": "2026-12-10 21:46",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "RWfd4HU6xQ4",
+      "brand": "AMETEK 阿美特克",
+      "channel": "AMETEK STC",
+      "channel_id": "UCtSsF3FPbpTLyp_8OSPYaRA",
+      "title": "Chatillon DFS3 Digital Force Gauge | Precision Force Measurement & Testing",
+      "url": "https://www.youtube.com/watch?v=RWfd4HU6xQ4",
+      "views": "5",
+      "source": "rss",
+      "published_sh": "2026-12-10 21:39",
+      "published_approx": false,
+      "carry": false
+    }
+  ],
   "channels_ok": 15
 }
