@@ -1,13 +1,13 @@
 {
-  "run_time": "2026-12-15T15:32:24.391305+00:00",
-  "run_time_sh": "2026-12-15 23:32",
-  "window_start_sh": "2026-12-14 18:11",
+  "run_time": "2026-12-15T17:13:08.929917+00:00",
+  "run_time_sh": "2026-12-16 01:13",
+  "window_start_sh": "2026-12-15 00:13",
   "channels_enabled": 15,
   "channels_ok": 15,
   "runner_count": 2,
   "new_count": 2,
-  "fresh_count": 2,
-  "carry_count": 0,
+  "fresh_count": 0,
+  "carry_count": 2,
   "report_at_sh": "2026-12-15 09:00",
   "videos": [
     {
@@ -21,7 +21,8 @@
       "source": "rss",
       "published_sh": "2026-12-15 21:15",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-15T15:32:24.391305+00:00"
     },
     {
       "video_id": "bgUQylVk7qE",
@@ -34,12 +35,13 @@
       "source": "rss",
       "published_sh": "2026-12-15 00:06",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-15T15:32:24.391305+00:00"
     }
   ],
   "failures": [],
   "status": "ok",
-  "catchup": true,
+  "catchup": false,
   "sources": {
     "rss": 15
   },
