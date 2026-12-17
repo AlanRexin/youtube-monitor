@@ -1,6 +1,33 @@
 {
-  "run_time": "2026-12-16T10:24:19.999389+00:00",
-  "run_time_sh": "2026-12-16 18:24",
-  "videos": [],
+  "run_time": "2026-12-17T01:51:15.392540+00:00",
+  "run_time_sh": "2026-12-17 09:51",
+  "videos": [
+    {
+      "video_id": "w96fCaeGoOM",
+      "brand": "Fluke 福禄克",
+      "channel": "Fluke Corporation",
+      "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
+      "title": "Fluke Tools",
+      "url": "https://www.youtube.com/shorts/w96fCaeGoOM",
+      "views": "253",
+      "source": "rss",
+      "published_sh": "2026-12-17 00:18",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "5FpxNq89AiA",
+      "brand": "Beamex 贝美克斯",
+      "channel": "BeamexCalibration",
+      "channel_id": "UCwQKBOxKye-nDL_dycFjq-Q",
+      "title": "Beamex Pharma CAL Day in Frankfurt, Germany",
+      "url": "https://www.youtube.com/watch?v=5FpxNq89AiA",
+      "views": "21",
+      "source": "rss",
+      "published_sh": "2026-12-16 19:24",
+      "published_approx": false,
+      "carry": false
+    }
+  ],
   "channels_ok": 15
 }
