@@ -1,6 +1,6 @@
 {
-  "run_time": "2026-12-18T00:51:45.082018+00:00",
-  "run_time_sh": "2026-12-18 08:51",
+  "run_time": "2026-12-18T02:53:17.904822+00:00",
+  "run_time_sh": "2026-12-18 10:53",
   "videos": [
     {
       "video_id": "WiFYojXKTCo",
@@ -13,7 +13,8 @@
       "source": "rss",
       "published_sh": "2026-12-18 00:10",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-18T00:51:45.082018+00:00"
     },
     {
       "video_id": "bxyH7TKp_TU",
@@ -26,7 +27,8 @@
       "source": "rss",
       "published_sh": "2026-12-17 23:00",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-18T00:51:45.082018+00:00"
     },
     {
       "video_id": "w96fCaeGoOM",
