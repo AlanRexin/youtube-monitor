@@ -1,21 +1,6 @@
 {
-  "run_time": "2026-12-19T02:50:20.409281+00:00",
-  "run_time_sh": "2026-12-19 10:50",
-  "videos": [
-    {
-      "video_id": "-GzQhv8l9Go",
-      "brand": "Fluke 福禄克",
-      "channel": "Fluke Corporation",
-      "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
-      "title": "RE+ 2026 Recap | Innovation, Insights & Highlights from Fluke",
-      "url": "https://www.youtube.com/watch?v=-GzQhv8l9Go",
-      "views": "167",
-      "source": "rss",
-      "published_sh": "2026-12-18 13:00",
-      "published_approx": false,
-      "carry": true,
-      "first_seen_run": "2026-12-19T00:46:17.756617+00:00"
-    }
-  ],
+  "run_time": "2026-12-19T23:56:50.052613+00:00",
+  "run_time_sh": "2026-12-20 07:56",
+  "videos": [],
   "channels_ok": 15
 }
