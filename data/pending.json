@@ -1,67 +1,19 @@
 {
-  "updated": "2026-12-18T02:53:17.904822+00:00",
+  "updated": "2026-12-19T00:46:17.756617+00:00",
   "report_at": "2026-12-18T09:00:00+08:00",
   "items": {
-    "w96fCaeGoOM": {
-      "first_seen_run": "2026-12-17T01:51:15.392540+00:00",
+    "-GzQhv8l9Go": {
+      "first_seen_run": "2026-12-19T00:46:17.756617+00:00",
       "item": {
-        "video_id": "w96fCaeGoOM",
+        "video_id": "-GzQhv8l9Go",
         "brand": "Fluke 福禄克",
         "channel": "Fluke Corporation",
         "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
-        "title": "Fluke Tools",
-        "url": "https://www.youtube.com/shorts/w96fCaeGoOM",
-        "views": "253",
+        "title": "RE+ 2026 Recap | Innovation, Insights & Highlights from Fluke",
+        "url": "https://www.youtube.com/watch?v=-GzQhv8l9Go",
+        "views": "167",
         "source": "rss",
-        "published_sh": "2026-12-17 00:18",
-        "published_approx": false,
-        "carry": false
-      }
-    },
-    "5FpxNq89AiA": {
-      "first_seen_run": "2026-12-17T01:51:15.392540+00:00",
-      "item": {
-        "video_id": "5FpxNq89AiA",
-        "brand": "Beamex 贝美克斯",
-        "channel": "BeamexCalibration",
-        "channel_id": "UCwQKBOxKye-nDL_dycFjq-Q",
-        "title": "Beamex Pharma CAL Day in Frankfurt, Germany",
-        "url": "https://www.youtube.com/watch?v=5FpxNq89AiA",
-        "views": "21",
-        "source": "rss",
-        "published_sh": "2026-12-16 19:24",
-        "published_approx": false,
-        "carry": false
-      }
-    },
-    "WiFYojXKTCo": {
-      "first_seen_run": "2026-12-18T00:51:45.082018+00:00",
-      "item": {
-        "video_id": "WiFYojXKTCo",
-        "brand": "Fluke 福禄克",
-        "channel": "Fluke Corporation",
-        "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
-        "title": "Unboxing the Fluke 381 Remote Display Clamp Meter",
-        "url": "https://www.youtube.com/shorts/WiFYojXKTCo",
-        "views": "91",
-        "source": "rss",
-        "published_sh": "2026-12-18 00:10",
-        "published_approx": false,
-        "carry": false
-      }
-    },
-    "bxyH7TKp_TU": {
-      "first_seen_run": "2026-12-18T00:51:45.082018+00:00",
-      "item": {
-        "video_id": "bxyH7TKp_TU",
-        "brand": "Fluke 福禄克",
-        "channel": "Fluke Corporation",
-        "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
-        "title": "Fluke VibXpert 3 | Choosing the Right Vibration Analyzer Package",
-        "url": "https://www.youtube.com/watch?v=bxyH7TKp_TU",
-        "views": "157",
-        "source": "rss",
-        "published_sh": "2026-12-17 23:00",
+        "published_sh": "2026-12-18 13:00",
         "published_approx": false,
         "carry": false
       }
