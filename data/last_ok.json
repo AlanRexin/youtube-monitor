@@ -1,6 +1,6 @@
 {
-  "run_time": "2026-12-19T00:46:17.756617+00:00",
-  "run_time_sh": "2026-12-19 08:46",
+  "run_time": "2026-12-19T02:50:20.409281+00:00",
+  "run_time_sh": "2026-12-19 10:50",
   "videos": [
     {
       "video_id": "-GzQhv8l9Go",
@@ -13,7 +13,8 @@
       "source": "rss",
       "published_sh": "2026-12-18 13:00",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-19T00:46:17.756617+00:00"
     }
   ],
   "channels_ok": 15
