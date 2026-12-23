@@ -1,6 +1,33 @@
 {
-  "run_time": "2026-12-22T04:32:16.896330+00:00",
-  "run_time_sh": "2026-12-22 12:32",
-  "videos": [],
+  "run_time": "2026-12-23T01:31:37.360080+00:00",
+  "run_time_sh": "2026-12-23 09:31",
+  "videos": [
+    {
+      "video_id": "rQy_buT9mdo",
+      "brand": "Fluke 福禄克",
+      "channel": "Fluke Corporation",
+      "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
+      "title": "FLuke ii1030 and ii1050",
+      "url": "https://www.youtube.com/shorts/rQy_buT9mdo",
+      "views": "224",
+      "source": "rss",
+      "published_sh": "2026-12-23 03:35",
+      "published_approx": false,
+      "carry": false
+    },
+    {
+      "video_id": "2W_EBT4AEuk",
+      "brand": "Mensor（WIKA 校准品牌）",
+      "channel": "Mensor LP",
+      "channel_id": "UCQe1k4TudcvW1MVoHDaVaxQ",
+      "title": "Company, Culture & the People Behind Mensor",
+      "url": "https://www.youtube.com/watch?v=2W_EBT4AEuk",
+      "views": "14",
+      "source": "rss",
+      "published_sh": "2026-12-22 22:00",
+      "published_approx": false,
+      "carry": false
+    }
+  ],
   "channels_ok": 15
 }
