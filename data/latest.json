@@ -1,14 +1,14 @@
 {
-  "run_time": "2026-12-24T01:38:21.369561+00:00",
-  "run_time_sh": "2026-12-24 09:38",
-  "window_start_sh": "2026-12-23 08:38",
+  "run_time": "2026-12-25T01:30:02.416374+00:00",
+  "run_time_sh": "2026-12-25 09:30",
+  "window_start_sh": "2026-12-24 08:30",
   "channels_enabled": 15,
   "channels_ok": 15,
   "runner_count": 2,
   "new_count": 2,
   "fresh_count": 0,
   "carry_count": 2,
-  "report_at_sh": "2026-12-24 09:00",
+  "report_at_sh": "2026-12-25 09:00",
   "videos": [
     {
       "video_id": "rQy_buT9mdo",
