@@ -1,7 +1,20 @@
 {
-  "run_time": "2026-12-29T05:04:33.262108+00:00",
-  "run_time_sh": "2026-12-29 13:04",
+  "run_time": "2026-12-30T02:00:53.054725+00:00",
+  "run_time_sh": "2026-12-30 10:00",
   "videos": [
+    {
+      "video_id": "fcAjk168TGw",
+      "brand": "Fluke 福禄克",
+      "channel": "Fluke Corporation",
+      "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
+      "title": "Fluke TIC122",
+      "url": "https://www.youtube.com/shorts/fcAjk168TGw",
+      "views": "1132",
+      "source": "rss",
+      "published_sh": "2026-12-29 20:41",
+      "published_approx": false,
+      "carry": false
+    },
     {
       "video_id": "Mil3C067iTo",
       "brand": "WIKA 威卡",
@@ -13,7 +26,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "NIe7jYDe410",
@@ -26,7 +40,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "u0bl7vhOnzA",
@@ -39,7 +54,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "_Ef0T7AYLFw",
@@ -52,7 +68,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "NgRoRqHCpfM",
@@ -65,7 +82,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "O2PrQ7svN4U",
@@ -78,7 +96,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "w4fiHBPxgWU",
@@ -91,7 +110,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "dtQor1QODeY",
@@ -104,7 +124,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "frRWwLN-Qwo",
@@ -117,7 +138,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "fC05C1MD5VU",
@@ -130,7 +152,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "SWMmWgGY-ng",
@@ -143,7 +166,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "XgQcFqKxmUw",
@@ -156,7 +180,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "GlRy_YG8fck",
@@ -169,7 +194,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "Y2aYjYAbg9k",
@@ -182,7 +208,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "VUy3h3Mp8-U",
@@ -195,7 +222,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "l-qFO_MWKJs",
@@ -208,7 +236,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "QFs4aPcLMPM",
@@ -221,7 +250,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "x4zEhNMEBcM",
@@ -234,7 +264,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "elyRf-S3wSQ",
@@ -247,7 +278,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "0bP2QyjPDCs",
@@ -260,7 +292,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "vn__GM3pcq4",
@@ -273,7 +306,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "a29SDEJLr8g",
@@ -286,7 +320,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "D2uPkRUTgi8",
@@ -299,7 +334,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "SSNfiqynSlI",
@@ -312,7 +348,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "0e9MVh18PJ8",
@@ -325,7 +362,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "IxhNLtP8jpI",
@@ -338,7 +376,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "4_XGWuRGAtM",
@@ -351,7 +390,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "o88iggH5S1g",
@@ -364,7 +404,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "OzLvwYb2gJY",
@@ -377,7 +418,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "AkajguuXr90",
@@ -390,7 +432,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "YfXsxS6yJvs",
@@ -403,7 +446,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "QKcXsm9_bz4",
@@ -416,7 +460,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "3zPkVDxqbdU",
@@ -429,7 +474,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "nDIGfip8PNA",
@@ -442,7 +488,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "7HJQXsCncVE",
@@ -455,7 +502,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "4orIiHdoJTU",
@@ -468,7 +516,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "cfcRnBIkP8Q",
@@ -481,7 +530,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "pgKoJ9sZ0_4",
@@ -494,7 +544,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "877qpCZ24yY",
@@ -507,7 +558,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "lDP0a69tJ7k",
@@ -520,7 +572,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "6VFW-MKhyw8",
@@ -533,7 +586,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "LTboDEPtY3U",
@@ -546,7 +600,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "1SUh57_I5_w",
@@ -559,7 +614,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "HsXvOrKxDKQ",
@@ -572,7 +628,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "wqv4-Vw74Fk",
@@ -585,7 +642,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "ZdWtSQ_jGk4",
@@ -598,7 +656,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "PHvwZ5sPl3g",
@@ -611,7 +670,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "vP62xW3EexM",
@@ -624,7 +684,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "XXT-q4qO59E",
@@ -637,7 +698,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "2viYVaDyB4Q",
@@ -650,7 +712,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "5CMRn-B4KKc",
@@ -663,7 +726,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "f0RYYm-NeXg",
@@ -676,7 +740,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "gKRZGJs6Za4",
@@ -689,7 +754,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     },
     {
       "video_id": "JFH3zTlV-UA",
@@ -702,7 +768,8 @@
       "source": "innertube",
       "published_sh": "2026-05-13 15:47",
       "published_approx": true,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-29T05:04:33.262108+00:00"
     }
   ],
   "channels_ok": 15
