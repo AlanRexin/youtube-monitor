@@ -1,15 +1,28 @@
 {
-  "run_time": "2026-12-30T02:00:53.054725+00:00",
-  "run_time_sh": "2026-12-30 10:00",
-  "window_start_sh": "2026-12-29 09:00",
+  "run_time": "2026-12-31T01:48:55.729658+00:00",
+  "run_time_sh": "2026-12-31 09:48",
+  "window_start_sh": "2026-12-30 08:48",
   "channels_enabled": 15,
   "channels_ok": 15,
   "runner_count": 2,
-  "new_count": 55,
+  "new_count": 56,
   "fresh_count": 1,
-  "carry_count": 54,
-  "report_at_sh": "2026-12-30 09:00",
+  "carry_count": 55,
+  "report_at_sh": "2026-12-31 09:00",
   "videos": [
+    {
+      "video_id": "uxZNn3VJMxg",
+      "brand": "Fluke 福禄克",
+      "channel": "Fluke Corporation",
+      "channel_id": "UCR7ecClA4Ul6SDWFySBBLlQ",
+      "title": "Fluke solar tools",
+      "url": "https://www.youtube.com/shorts/uxZNn3VJMxg",
+      "views": "862",
+      "source": "rss",
+      "published_sh": "2026-12-31 00:14",
+      "published_approx": false,
+      "carry": false
+    },
     {
       "video_id": "fcAjk168TGw",
       "brand": "Fluke 福禄克",
@@ -21,7 +34,8 @@
       "source": "rss",
       "published_sh": "2026-12-29 20:41",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2026-12-30T02:00:53.054725+00:00"
     },
     {
       "video_id": "Mil3C067iTo",
