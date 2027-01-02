@@ -1,14 +1,14 @@
 {
-  "run_time": "2027-01-01T01:58:27.219928+00:00",
-  "run_time_sh": "2027-01-01 09:58",
-  "window_start_sh": "2026-12-31 08:48",
+  "run_time": "2027-01-02T02:06:01.044762+00:00",
+  "run_time_sh": "2027-01-02 10:06",
+  "window_start_sh": "2027-01-01 08:58",
   "channels_enabled": 15,
   "channels_ok": 15,
   "runner_count": 2,
   "new_count": 57,
-  "fresh_count": 1,
-  "carry_count": 56,
-  "report_at_sh": "2027-01-01 09:00",
+  "fresh_count": 0,
+  "carry_count": 57,
+  "report_at_sh": "2027-01-02 09:00",
   "videos": [
     {
       "video_id": "T0O-Xl0wMYs",
@@ -21,7 +21,8 @@
       "source": "rss",
       "published_sh": "2026-12-31 23:47",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2027-01-01T01:58:27.219928+00:00"
     },
     {
       "video_id": "uxZNn3VJMxg",

@@ -1,6 +1,6 @@
 {
-  "run_time": "2027-01-01T01:58:27.219928+00:00",
-  "run_time_sh": "2027-01-01 09:58",
+  "run_time": "2027-01-02T02:06:01.044762+00:00",
+  "run_time_sh": "2027-01-02 10:06",
   "videos": [
     {
       "video_id": "T0O-Xl0wMYs",
@@ -13,7 +13,8 @@
       "source": "rss",
       "published_sh": "2026-12-31 23:47",
       "published_approx": false,
-      "carry": false
+      "carry": true,
+      "first_seen_run": "2027-01-01T01:58:27.219928+00:00"
     },
     {
       "video_id": "uxZNn3VJMxg",
